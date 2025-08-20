@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Senderismo en la Naturaleza</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #f7fafc;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100 text-gray-800">
+    <div class="container mx-auto px-4 py-8 max-w-4xl">
+      <div class="flex justify-end mb-4">
+        <button
+          id="lang-toggle"
+          class="bg-orange-600 text-white font-bold py-2 px-4 rounded-full shadow-lg hover:bg-orange-700 transition-colors duration-300"
+        >
+          English
+        </button>
+      </div>
+
+      <!-- Spanish Content -->
+      <div
+        id="es-content"
+        class="bg-white rounded-xl shadow-2xl overflow-hidden mb-8"
+      >
+        <!-- Header Section -->
+        <div
+          class="relative bg-cover bg-center h-96 rounded-t-xl"
+          style="background-image: url('https://picsum.photos/id/54/1200/600/')"
+        >
+          <div class="absolute inset-0 bg-black opacity-40 rounded-t-xl"></div>
+          <div
+            class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center p-6"
+          >
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4 drop-shadow-lg">
+              ¡Escápate a la Naturaleza!
+            </h1>
+            <h2 class="text-xl md:text-2xl font-light">
+              Senderismo en
+              <span class="font-bold">El Tambillo</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="p-8 md:p-12">
+          <!-- Main Description -->
+          <section class="mb-10">
+            <h3 class="text-3xl font-bold text-orange-600 mb-4">
+              ¿Qué es la Actividad?
+            </h3>
+            <p class="text-lg leading-relaxed">
+              Únete a nuestra caminata grupal por el sendero de El Tambillo.
+              Disfruta de paisajes espectaculares, aire fresco y la compañía de
+              otros amantes de la naturaleza. Ya seas un senderista
+              experimentado o un principiante, esta ruta es un desafío.
+              Asegurate de estar en buen estado físico.
+            </p>
+          </section>
+
+          <!-- Event Details Section -->
+          <section class="mb-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+              <h3 class="text-3xl font-bold text-orange-600 mb-4">
+                Detalles de la Actividad
+              </h3>
+              <ul class="space-y-4 text-lg">
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">📅</span>
+                  <div>
+                    <span class="font-bold">Fecha:</span> Primer y Tercer
+                    Domingo de cada mes
+                  </div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">⏰</span>
+                  <div>
+                    <span class="font-bold">Hora:</span> 6:00 am a 1:00 pm
+                  </div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">📍</span>
+                  <div>
+                    <span class="font-bold">Punto de Encuentro:</span>
+                    Parqueadero Los Ángeles Termal (Rivera)
+                  </div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">🗺️</span>
+                  <div><span class="font-bold">Distancia:</span> ~ 20 km</div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">⛰️</span>
+                  <div>
+                    <span class="font-bold">Cambio de elevación:</span> +1000
+                    metros
+                  </div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">💪</span>
+                  <div>
+                    <span class="font-bold">Dificultad:</span>
+                    Difícil
+                  </div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">💰</span>
+                  <div><span class="font-bold">Costo:</span> [Precio]</div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- What to Bring Section -->
+            <div>
+              <h3 class="text-3xl font-bold text-orange-600 mb-4">
+                ¿Qué Traer?
+              </h3>
+              <ul class="space-y-2 text-lg">
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">💧</span>Agua (mínimo 1.5 litros)
+                </li>
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">👟</span>Calzado de senderismo o
+                  deportivo cómodo
+                </li>
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">☀️</span>Protector solar y
+                  sombrero
+                </li>
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">🥪</span>Un pequeño snack o
+                  almuerzo
+                </li>
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">👕</span>Ropa adecuada para el
+                  clima
+                </li>
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">🎒</span>Mochila para tus
+                  pertenencias
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Call to Action -->
+          <section class="text-center mt-12">
+            <h3 class="text-3xl font-bold mb-4 text-orange-600">
+              ¡Reserva tu Lugar!
+            </h3>
+            <p class="text-lg mb-6">
+              El espacio es limitado, ¡asegura tu cupo hoy mismo!
+            </p>
+            <a
+              href="https://deregistro.shop/"
+              class="inline-block bg-orange-600 text-white text-xl font-bold py-4 px-8 rounded-full shadow-lg hover:bg-orange-700 transform hover:scale-105 transition-all duration-300"
+            >
+              Regístrate Ahora
+            </a>
+            <p class="text-sm text-gray-500 mt-6">
+              Aviso: [Información adicional, p. ej., "La actividad será
+              cancelada en caso de mal tiempo extremo."]
+            </p>
+          </section>
+        </div>
+      </div>
+
+      <!-- English Content (hidden by default) -->
+      <div
+        id="en-content"
+        class="bg-white rounded-xl shadow-2xl overflow-hidden mb-8 hidden"
+      >
+        <!-- Header Section -->
+        <div
+          class="relative bg-cover bg-center h-96 rounded-t-xl"
+          style="background-image: url('https://picsum.photos/id/54/1200/600/')"
+        >
+          <div class="absolute inset-0 bg-black opacity-40 rounded-t-xl"></div>
+          <div
+            class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center p-6"
+          >
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4 drop-shadow-lg">
+              Escape to Nature!
+            </h1>
+            <h2 class="text-xl md:text-2xl font-light">
+              Hiking Adventure at
+              <span class="font-bold">El Tambillo</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="p-8 md:p-12">
+          <!-- Main Description -->
+          <section class="mb-10">
+            <h3 class="text-3xl font-bold text-orange-600 mb-4">
+              What's the Activity?
+            </h3>
+            <p class="text-lg leading-relaxed">
+              Join our group hike through the trail of El Tambillo. Enjoy
+              spectacular scenery, fresh air, and the company of fellow nature
+              lovers. Whether you're an experienced hiker or a beginner, this
+              trail is a challenge.
+            </p>
+          </section>
+
+          <!-- Event Details Section -->
+          <section class="mb-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+              <h3 class="text-3xl font-bold text-orange-600 mb-4">
+                Event Details
+              </h3>
+              <ul class="space-y-4 text-lg">
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">📅</span>
+                  <div>
+                    <span class="font-bold">Date:</span> 1st and 3rd Sunday of
+                    every month
+                  </div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">⏰</span>
+                  <div>
+                    <span class="font-bold">Time:</span> 6:00 am to 1:00 pm
+                  </div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">📍</span>
+                  <div>
+                    <span class="font-bold">Meeting Point:</span> Los Angeles
+                    Termal parking lot (Rivera)
+                  </div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">🗺️</span>
+                  <div><span class="font-bold">Distance:</span> ~20 km</div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">⛰️</span>
+                  <div>
+                    <span class="font-bold">Elevation gain:</span> +1000 meters
+                  </div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">💪</span>
+                  <div>
+                    <span class="font-bold">Difficulty:</span>
+                    Difficult
+                  </div>
+                </li>
+                <li class="flex items-center">
+                  <span class="text-2xl mr-3">💰</span>
+                  <div><span class="font-bold">Cost:</span> [Price]</div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- What to Bring Section -->
+            <div>
+              <h3 class="text-3xl font-bold text-orange-600 mb-4">
+                What to Bring
+              </h3>
+              <ul class="space-y-2 text-lg">
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">💧</span>Water (minimum 1.5
+                  liters)
+                </li>
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">👟</span>Comfortable hiking or
+                  athletic shoes
+                </li>
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">☀️</span>Sunscreen and a hat
+                </li>
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">🥪</span>A small snack or lunch
+                </li>
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">👕</span>Appropriate clothing for
+                  the weather
+                </li>
+                <li class="flex items-start">
+                  <span class="text-2xl mr-2">🎒</span>A backpack for your
+                  belongings
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Call to Action -->
+          <section class="text-center mt-12">
+            <h3 class="text-3xl font-bold mb-4 text-orange-600">
+              Reserve Your Spot!
+            </h3>
+            <p class="text-lg mb-6">
+              Space is limited, secure your spot today!
+            </p>
+            <a
+              href="[Registration URL]"
+              class="inline-block bg-orange-600 text-white text-xl font-bold py-4 px-8 rounded-full shadow-lg hover:bg-orange-700 transform hover:scale-105 transition-all duration-300"
+            >
+              Register Now
+            </a>
+            <p class="text-sm text-gray-500 mt-6">
+              Disclaimer: [Additional information, e.g., "The event will be
+              canceled in case of severe weather."]
+            </p>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const langToggleBtn = document.getElementById("lang-toggle");
+      const esContent = document.getElementById("es-content");
+      const enContent = document.getElementById("en-content");
+
+      // Initial state
+      let isEnglish = false;
+      enContent.style.display = "none";
+
+      langToggleBtn.addEventListener("click", () => {
+        isEnglish = !isEnglish;
+        if (isEnglish) {
+          esContent.style.display = "none";
+          enContent.style.display = "block";
+          langToggleBtn.textContent = "Español";
+        } else {
+          esContent.style.display = "block";
+          enContent.style.display = "none";
+          langToggleBtn.textContent = "English";
+        }
+      });
+    </script>
+  </body>
+</html>
